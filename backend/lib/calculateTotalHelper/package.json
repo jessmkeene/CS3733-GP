@@ -1,0 +1,10 @@
+{
+  "name": "calculateTotal",
+  "version": "1.0.0",
+  "description": "Helper Lambda function to calculate totals for receipts and shopping lists",
+  "main": "calculateTotal.mjs",
+  "dependencies": {
+    "mysql2": "^3.11.5"
+  }
+}
+
