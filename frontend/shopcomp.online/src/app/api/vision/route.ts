@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
 
     // Use the service key provided
     const client = new OpenAI({ 
-      apiKey: 'secret'
+      [key here]
     })
 
     // Use Chat Completions API with vision support
